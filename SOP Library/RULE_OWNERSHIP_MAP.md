@@ -23,6 +23,7 @@ If this map conflicts with `WORKFLOW_GUIDANCE.md`, follow `WORKFLOW_GUIDANCE.md`
 | Rule Source | Owner | Edit Authority | Primary Readers |
 | --- | --- | --- | --- |
 | `WORKFLOW_GUIDANCE.md` | Workflow Creation / Master Control | Workflow Creation / Master Control only | All blocks |
+| `MASTER_CONTROL_MIGRATION_PACKET.md` | Workflow Creation / Master Control | Workflow Creation / Master Control only | New Master Control, all blocks during rebuild |
 | `Knowledge Base/` | Workflow Creation / Master Control | Workflow Creation / Master Control; relevant block may propose updates | All blocks during startup, consolidation, or migration |
 | `Knowledge Base/MONTHLY_KNOWLEDGE_MANAGEMENT.md` | Workflow Creation / Master Control | Workflow Creation / Master Control | All blocks |
 | `SOP Library/RULE_CHANGE_MANAGEMENT_PROCESS.md` | Workflow Creation / Master Control | Workflow Creation / Master Control | All blocks |

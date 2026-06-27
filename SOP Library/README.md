@@ -8,6 +8,7 @@ Stores standard operating procedures for the Thai documentation workflow.
 
 These files currently exist and may be read directly when their topic applies:
 
+- `../MASTER_CONTROL_MIGRATION_PACKET.md`: startup packet for rebuilding Master Control and all workflow blocks after project migration or new Codex project creation.
 - `PROJECT_SOP_VISUAL.md`: visual map of the full project SOP, including architecture, shipment routing, document triggers, notification levels, and knowledge consolidation.
 - `RULE_OWNERSHIP_MAP.md`: ownership and edit-authority map for global rules, work-pool rules, block rules, and specialized libraries.
 - `RULE_CHANGE_MANAGEMENT_PROCESS.md`: rule replacement process requiring old-vs-new comparison, user confirmation, and superseded cleanup before meaning-changing rule or operating-position replacements.
