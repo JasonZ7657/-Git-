@@ -1,0 +1,49 @@
+# Local secrets and machine-specific settings
+.env
+.env.*
+!.env.example
+mail.local.json
+imap.local.json
+
+# Runtime/cache folders
+node_modules/
+.codex/
+.agents/
+.codex_tmp/
+tmp/
+tmp_*/
+.tmp.*
+__pycache__/
+*.pyc
+
+# Mail cache and local indexes
+outputs/mail/index/
+*.sqlite
+*.sqlite3
+*.db
+
+# Business files belong in Google Drive backups, not GitHub
+Shipments/*
+!Shipments/README.md
+Archive/*
+!Archive/README.md
+台账整理/
+*.pdf
+*.xls
+*.xlsx
+*.xlsm
+*.doc
+*.docx
+*.rar
+*.zip
+*.7z
+*.jpg
+*.jpeg
+*.png
+
+# Keep template/governance markdown and scripts versionable
+!Templates/**/*.md
+!Templates/**/*.txt
+!tools/**/*.md
+!tools/**/*.py
+!tools/**/*.mjs
