@@ -56,7 +56,7 @@ Use `SOP Library/DOCUMENT_TASK_HANDOFF_TEMPLATES.md` for the short copy-ready di
 1. If source files are not in the shipment `Input`, either place them directly when the target path is clear or coordinate with Automation Monitoring / Workflow Creation.
 2. If the user asks to check or verify a document, assign `单据核对1` first when available; use `单据核对2` only when `单据核对1` is busy or unavailable.
 3. If the user asks to make documents and the source is clear, assign `单据制作1` first when available; use `单据制作2` or `单据制作3` only when `单据制作1` is busy or unavailable.
-4. Every creation assignment must include a short task packet: shipment, customer, document type, active source files, verified template registry/path, customer rule path, known risks, low-confidence fields, `final_output_authority`, and files/scope not to touch.
+4. Every creation assignment must include a short task packet: `workspace_root`, shipment, customer, document type, active source files, verified template registry/path, customer rule path, known risks, low-confidence fields, `final_output_authority`, and files/scope not to touch.
 5. If source data is unclear, conflicting, OCR-dependent, incomplete, or low-confidence, route to Document Checking or ask the user before making final documents.
 6. Do not duplicate the same task to multiple threads unless the user explicitly asks for parallel work or a documented urgent exception requires it.
 7. After a draft is made, route it to Document Checking with Document Creation's self-check note and the active verified template registry/path for that customer/document type.
@@ -78,6 +78,7 @@ Document Dispatch must require a standard handoff package before treating a docu
 Required fields:
 
 - `handoff_type`: `draft_created`, `blocker_found`, `rework_completed`, `checking_result`, `final_output_placed`, `misplaced_withdrawn`, or `file_action_needed`.
+- `workspace_root`: active workspace from `PROJECT_LOCATION.md`.
 - `shipment`: invoice/shipment number and customer.
 - `document_type`: CIPL, SI, VGM, ISF, Draft B/L, export declaration, or other document type.
 - `document_status`, `action_status`, `current_status`.
@@ -92,6 +93,8 @@ Required fields:
 - `next_action`: who should do what next.
 
 Do not accept vague handoffs such as `done`, `approved`, `checked`, or `completed` as closure. If a package is missing material fields, ask the sending block to complete the package before routing the next step, unless the user has declared an urgent exception and the missing field is clearly not relevant.
+
+If a task packet or handoff contains an `E:\泰国单证` path without explicit travel mode or user-specified E drive use, treat the path as low confidence. Confirm or convert it to the active `workspace_root` before assigning or routing the next step.
 
 ## Reasoning Quality
 

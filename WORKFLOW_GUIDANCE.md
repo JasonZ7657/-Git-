@@ -214,7 +214,7 @@ During weekly consolidation, if a candidate rule concerns a specific block's exe
 
 The weekly pass must also clean `outputs/pending_updates.md` by removing or archiving completed, synchronized, superseded, obsolete, or non-actionable items to the appropriate monthly archive.
 
-The weekly pass must include a rules-file encoding and Chinese display cleanliness check. Workflow Creation should inspect durable rule files for real mojibake or unreadable Chinese text, especially `WORKFLOW_GUIDANCE.md`, `SOP Library/*.md`, `Customer Rules/*.md`, customer template README files, `Shipments/README.md`, `Archive/README.md`, and other central rule files. If the issue is only terminal display encoding, do not rewrite the file. If the file content is actually corrupted or unreadable, repair only the affected text and preserve rule meaning.
+The weekly pass must include a rules-file encoding and Chinese display cleanliness check. Workflow Creation should inspect durable rule files for real mojibake or unreadable Chinese text, especially `WORKFLOW_GUIDANCE.md`, `MASTER_CONTROL_MIGRATION_PACKET.md`, `PROJECT_LOCATION.md`, `SOP Library/*.md`, `Customer Rules/*.md`, customer template README files, `Shipments/README.md`, `Archive/README.md`, and other central rule files. If the issue is only terminal display encoding, do not rewrite the file. If the file content is actually corrupted or unreadable, repair only the affected text and preserve rule meaning.
 
 Monthly archive should run on the 1st day of each month, but only after knowledge completeness is checked.
 
@@ -450,6 +450,7 @@ Core responsibilities:
 
 - identify the shipment, customer, source file type, and current document status
 - read central records before routing: `WORKFLOW_GUIDANCE.md`, `outputs/pending_updates.md`, `Shipments/README.md`, `Lessons Learned/`, and relevant customer/SOP files
+- include the current `workspace_root` from `PROJECT_LOCATION.md`; the normal-office value is `C:\Users\Administrator\Desktop\泰国单证`
 - include `final_output_authority` in every document task packet; if it is unclear or omitted, use `none`
 - route creation tasks to `单据制作1`, `单据制作2`, or `单据制作3` by priority and availability, with `单据制作1` first when available
 - route checking tasks to `单据核对1` or `单据核对2` by priority and availability, with `单据核对1` first when available
@@ -464,6 +465,7 @@ Document Creation, Document Checking, and Document Dispatch must use a standard 
 The handoff package must include:
 
 - `handoff_type`: `draft_created`, `blocker_found`, `rework_completed`, `checking_result`, `final_output_placed`, `misplaced_withdrawn`, or `file_action_needed`.
+- `workspace_root`: the active workspace confirmed from `PROJECT_LOCATION.md`.
 - `shipment`: invoice/shipment number and customer.
 - `document_type`: CIPL, SI, VGM, ISF, Draft B/L, export declaration, or other document type.
 - `document_status`, `action_status`, `current_status`: the six-field status layers used by pending.
@@ -478,6 +480,8 @@ The handoff package must include:
 - `next_action`: who should do what next.
 
 Do not close a task, ask another block to continue, or update monitoring as final based only on vague wording such as `done`, `approved`, `checked`, or `completed`. Document Dispatch should ask the sending block for missing package fields before treating the handoff as complete, unless the user has declared an urgent exception and the missing field is clearly not relevant.
+
+If a document task packet or handoff package contains an `E:\泰国单证` path while the project is in normal-office mode, treat that path as low confidence unless the user explicitly declared travel mode or specifically requested E drive use. The receiving block should confirm or convert the path to the active C drive workspace before execution.
 
 Boundaries:
 

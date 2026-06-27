@@ -13,6 +13,8 @@ These templates do not replace the full SOP rules. They are the minimum fields r
 - If `final_output_authority` is missing or unclear, write `none`.
 - Do not use vague status words such as `done`, `approved`, `checked`, or `completed` without the required fields.
 - For Mail Pool evidence, use `SOP Library/MAIL_COMMUNICATION_PROCESS.md` / Mail Evidence Sync Packet instead of these document templates.
+- Every dispatch task, creation handoff, and checking handoff must include `workspace_root`. The default normal-office value is `C:\Users\Administrator\Desktop\泰国单证`.
+- If any package contains an `E:\泰国单证` path without explicit user-declared travel mode or user-specified E drive use, treat the path as low confidence and confirm or convert it to the active C drive workspace before execution.
 
 ## Dispatch Task Packet
 
@@ -20,6 +22,7 @@ Use this when Document Dispatch assigns work to Document Creation or Document Ch
 
 ```text
 handoff_type: dispatch_task
+workspace_root: C:\Users\Administrator\Desktop\泰国单证
 shipment:
 customer:
 document_type:
@@ -43,6 +46,7 @@ Required minimum for urgent dispatch:
 
 ```text
 shipment:
+workspace_root:
 document_type:
 assigned_to:
 source_files:
@@ -60,6 +64,7 @@ Use this when Document Creation creates a draft, finds a blocker, completes rewo
 
 ```text
 handoff_type: draft_created / blocker_found / rework_completed / final_output_placed / misplaced_withdrawn / file_action_needed
+workspace_root: C:\Users\Administrator\Desktop\泰国单证
 shipment:
 customer:
 document_type:
@@ -81,6 +86,7 @@ Required minimum for urgent creation handoff:
 
 ```text
 handoff_type:
+workspace_root:
 shipment:
 document_type:
 file_paths:
@@ -98,6 +104,7 @@ Use this when Document Checking reports a checking result, returns an error card
 
 ```text
 handoff_type: checking_result / file_action_needed / status_correction
+workspace_root: C:\Users\Administrator\Desktop\泰国单证
 shipment:
 customer:
 document_type:
@@ -117,6 +124,7 @@ Required minimum for urgent checking handoff:
 
 ```text
 handoff_type: checking_result
+workspace_root:
 shipment:
 document_type:
 checked_files:
@@ -140,3 +148,4 @@ Document Checking conclusions must use only:
 ## Update History
 
 - 2026-06-27: Created short document task and handoff templates after all-block self-check identified missing-field risk during urgent work.
+- 2026-06-27: Added `workspace_root` to dispatch, creation, and checking packages after C-drive active workspace restoration; E-drive paths are low confidence unless user-declared travel mode applies.
