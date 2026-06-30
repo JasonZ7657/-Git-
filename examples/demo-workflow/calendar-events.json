@@ -1,0 +1,25 @@
+{
+  "calendar_event_types_allowed": ["vgm_cutoff", "loading"],
+  "items": [
+    {
+      "shipment_id": "DEMO00001",
+      "event_type": "loading",
+      "event_time": "2026-06-30T08:00:00+07:00",
+      "customer": "Customer A",
+      "booking_no": "BOOKING00001",
+      "vessel_voyage": "VESSEL ALPHA V.001E",
+      "confidence": "high",
+      "source_label": "demo monitor summary"
+    },
+    {
+      "shipment_id": "DEMO00001",
+      "event_type": "vgm_cutoff",
+      "event_time": "2026-07-01T17:00:00+07:00",
+      "customer": "Customer A",
+      "booking_no": "BOOKING00001",
+      "vessel_voyage": "VESSEL ALPHA V.001E",
+      "confidence": "high",
+      "source_label": "demo monitor summary"
+    }
+  ]
+}

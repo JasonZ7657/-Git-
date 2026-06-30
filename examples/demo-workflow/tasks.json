@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "task_id": "TASK-DEMO-0001",
+      "task_type": "document_checking",
+      "shipment_id": "DEMO00001",
+      "current_status": "assigned",
+      "owner_agent": "Document Checking",
+      "priority": "normal",
+      "next_action": "review demo invoice pack"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+From: sender***@example.com
+To: ops***@example.com
+Subject: Demo shipment documents for DEMO00001
+
+Hello,
+
+Please find attached the fictional documents for demo shipment DEMO00001.
+
+Regards,
+Demo Sender

@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "shipment_id": "DEMO00001",
+      "customer": "Customer A",
+      "booking_no": "BOOKING00001",
+      "vessel_voyage": "VESSEL ALPHA V.001E",
+      "current_step": "waiting_for_document_review",
+      "next_action": "route_to_document_checking",
+      "low_confidence_fields": []
+    }
+  ]
+}

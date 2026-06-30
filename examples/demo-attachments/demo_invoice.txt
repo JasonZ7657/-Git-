@@ -1,0 +1,9 @@
+Demo Invoice
+
+Seller: Anonymous Company
+Buyer: Customer A
+Invoice No.: DEMO-INV-0001
+Shipment ID: DEMO00001
+Amount: 1,000.00 USD
+
+This is fictional sample data.

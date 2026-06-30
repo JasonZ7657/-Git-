@@ -1,0 +1,8 @@
+Demo Commercial Invoice and Packing List
+
+Shipment ID: DEMO00001
+Customer: Customer A
+Packages: 100 cartons
+Gross Weight: 1,000.00 KG
+
+This is fictional sample data.

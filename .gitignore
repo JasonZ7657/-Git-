@@ -1,0 +1,63 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+credentials/
+secret/
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cert
+
+# Runtime data and generated artifacts
+logs/
+cache/
+temp/
+tmp/
+outputs/
+Shipments/
+Archive/
+Customer Rules/
+Templates/
+Knowledge Base/
+Lessons Learned/
+Special Cases/
+区块背包/
+台账整理/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.xlsx
+*.xls
+*.xlsm
+*.pdf
+*.docx
+*.png
+*.jpg
+*.jpeg
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local Git staging archives
+github_staging/archive/previous-github-repository/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+~$*

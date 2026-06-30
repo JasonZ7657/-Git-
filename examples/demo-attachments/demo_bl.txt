@@ -1,0 +1,7 @@
+Demo Bill of Lading
+
+Shipment ID: DEMO00001
+Booking No.: BOOKING00001
+Vessel/Voyage: VESSEL ALPHA V.001E
+
+This is fictional sample data.

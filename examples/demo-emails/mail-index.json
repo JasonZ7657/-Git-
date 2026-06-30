@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "folder": "MAILBOX_A",
+      "uid": "1001",
+      "from_display_masked": "sender***@example.com",
+      "subject": "Demo shipment documents for DEMO00001",
+      "date_iso": "2026-06-30T09:00:00+07:00",
+      "invoice_numbers": ["DEMO00001"],
+      "attachment_count": 2,
+      "category": "document_evidence"
+    }
+  ]
+}
